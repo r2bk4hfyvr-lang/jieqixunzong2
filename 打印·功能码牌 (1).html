@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>节气灵犀 · 功能码牌（A4 打印）</title>
+<style>
+@page { size: A4 portrait; margin: 8mm; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; font-family: "Songti SC","STSong","SimSun",serif; color: #0B1122; }
+.sheet { width: 194mm; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr;
+          grid-auto-rows: 138mm; gap: 5mm 6mm; }
+.card { position: relative; border: .4mm solid #B08A46; padding: 7mm 6mm 4mm;
+         display: flex; flex-direction: column; align-items: center; text-align: center;
+         overflow: hidden; background: #FBF6EA; break-inside: avoid; }
+.card::before { content:""; position:absolute; left:0; top:0; width:100%; height:3.2mm; background: var(--c); }
+.card::after { content:""; position:absolute; inset:1.4mm; border:.25mm solid rgba(176,138,70,.35); pointer-events:none; }
+.kick { font-size: 7.4pt; letter-spacing:.42em; color:#B08A46; text-indent:.42em; }
+.name { font-size: 21pt; letter-spacing:.14em; margin-top: 2.6mm; text-indent:.14em; }
+.desc { font-size: 8.6pt; color:#5B5445; line-height:1.75; margin-top: 2mm; min-height: 9mm; }
+.qrbox { margin: auto 0 0; padding: 2mm; background:#FBF6EA; }
+.qrbox img { display:block; width: 54mm; height: 54mm; }
+.where { font-size: 8.2pt; color:#B08A46; letter-spacing:.08em; margin: 2.6mm 0 auto; }
+.where b { color:#0B1122; font-weight:600; }
+.foot { position:absolute; bottom: 3mm; width: 88%; text-align:center; font-size:6.2pt;
+         color:#8A8375; letter-spacing:.04em; white-space:nowrap; overflow:hidden; }
+.card.warn .name { color:#9B3B2F; }
+.card.warn::before { background:#B4442F !important; }
+
+@media screen { body { background:#e8e4da; padding: 8mm 0; } .sheet { background:#fff; box-shadow: 0 2mm 8mm rgba(0,0,0,.15); } }
+</style></head><body><div class="sheet">
+  <div class="card" style="--c:#B08A46">
+    <div class="kick">STEP 00 · 玩 法</div>
+    <div class="name">怎么玩</div>
+    <div class="desc">五步说明 + 五个灵息码全在这里。<br>第一次来，先扫这张。</div>
+    <div class="qrbox"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAnYAAAJ2AQMAAADoml26AAAABlBMVEULESL79uojs0HnAAAC5UlEQVR42u3dTW7bMBAG0EF9AB3JV9eRcgADqutS5JCWHDrNJsXjxkisvE2AD5zhj2L71nELHo/H4/F4PB6Px+PxeDwej8fj8Xg83v/ifUQbl8dP96/j78eyrfuTj++uW3r4/lP1fsX3Dh6P93O9Ll9qTtwzpI4SLOuQbO2RD/nC4/Em8qVMR9r85c/E5T7K/KX+ctsfKbMZ+cLj8ebz5TFHKcFya0+u0UeQfOHxeF+Yv1y3R7CUtFm7boz5C4/H+7f+S86Q2Mukvb+r/8Lj8d7IlzZqhpx/pCFfeDze63zpR5m41DbM1lVLp+vd/h88Hu9VvqxROi65FCrrR4+mzJK2wei/8Hi8yfootXJrtzeHzrYXRsezGfnC4/GO8+XatWHyMnVtyvRF07jpTr7weLzzfKlbXcbZTH0y6qaYZdjpK194PN7r/ktZHKoZUrsxbW6ztGqplEnyhcfjvc6XNW2XG8ukmjatN7N0fyBfeDzei/roqWtbzx/V/ss17b3bWpkkX3g83lT/pa0Y9Tt2I5dC+3ehPuLxeHP1Ua2I0lHpliix107X8WCAfOHxeJ/ny5KqpX7jy6VFUITzRzwe7736qB1ljGHjbtTsue0P6O/yeLzpfIk42GYXaZm6v7QhJZF84fF4r+ujPDkZa6CIwy149r/weLzZ+cstH5Xupyr5kfG2TPnC4/Gm+i/5cpdaGMXJiQDrRzweby5f2vwlX+x9O7//RX+Xx+NN1kf5jPQaT1OVg4vr9F94PN7n+XJwf11E3lE3XgrzIV94PN4b85cyLt0b1UrjpfxBavq6X4rH4833X/p3wI43ei9dx+X5UJJ84fF4p/lS4qIdBViGV8FGDHvvrB/xeLz382VctG73v6RjAs4f8Xi8r+VLWq0+eKO9/i6Px/tS/+X0YGO+NNP9uzwebzJf2kjrR/0ddfU1SO6v4/F48/nyHePG4/F4PB6Px+PxeDwej8fj8Xg8Ho/H+9neb5gLF8SRfU76AAAAAElFTkSuQmCC"></div>
+    <div class="where">建议张贴 · <b>入口展板 / 签到台</b></div>
+    <div class="foot">项目一 · AI 节气盲盒与灵犀寻踪　·　未来技术 2604 团支部</div>
+  </div>
+  <div class="card" style="--c:#6FD8BF">
+    <div class="kick">STEP 02 · 唤 醒</div>
+    <div class="name">守护神直达</div>
+    <div class="desc">五灵已集齐？跳过寻踪，<br>直接进 AI 终端生成专属守护神。</div>
+    <div class="qrbox"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAj4AAAI+AQMAAACG/JLvAAAABlBMVEULESL79uojs0HnAAACRklEQVR42u3dQW7CMBAFUKs5AEfi6hwpB4iUQrDjcULVDarK6HmDSuhbVPrYM3bSsr5nLAUEAoFAIBAIBAKBQCAQCAQCgUAg0D+B5tLHtP10v3y5X9h+uq7bhfpSx7VDX+VNAwQC/Q00pH8P8z3v63p7pL8mfEv/1F7OvyD9INCnp7/N78/0t6DXL4GlXZvb8kD6QaCU6a+x38bl+V0wSz8IlD/9NeFbHVA/GboA0g8C5a3763fBY9KvHcHYE1D3g0C50t/HdOjzxZcwpB8ESpH+89jm/rg9GPN+2Dr0xwaBPjn9t/D+Jazul2fXr745bANKPwiUpO5v6/m9wTd2/UovAKQfBEpW94e8X19t9O+twN78k34QKMPcP5b4pwKgnJYH0g8Cpaj7T1t9y+HDdf9v7xBY+YNAaVb+L/t8Y/rbHUDqfhAo1cq/DId629w/HuvbiwMrfxAo0dzf1/OhB/jL/X/SDwKlWfnX2N/2k/3jgd9x91/6QaAkc/90qgPWYxdgeNaH9INAyer+em1prf997o+nfez3g0CJ0h/P95TSXy79CJB7/ECgrHP/+VhfX/nH4f5+EChN+scx//iAr9V+PwiUbu4fJ/Y4xpX/7KQvCJSv7g8Hfmvsby39/SNzKfb7QaDEdf9p9//V43+kHwRKmP74aN946Ge491/6QaCUc38cL5/4Kf0gUMq6/zpM+mPdr+sHAuVKfyzq18PpvrI/92c6nAmWfhDo09PvP52CQCAQCAQCgUAgEAgEAoFAIBAI9MHQN+uVIfpMR7DOAAAAAElFTkSuQmCC"></div>
+    <div class="where">建议张贴 · <b>AI 终端台 / 排队处</b></div>
+    <div class="foot">项目一 · AI 节气盲盒与灵犀寻踪　·　未来技术 2604 团支部</div>
+  </div>
+  <div class="card" style="--c:#E0604F">
+    <div class="kick">STEP 04 · 抽 奖</div>
+    <div class="name">抽奖直达</div>
+    <div class="desc">生成过守护神就能转一次。<br>凭手机上的中奖结果到兑换台领奖。</div>
+    <div class="qrbox"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAnYAAAJ2AQMAAADoml26AAAABlBMVEULESL79uojs0HnAAAC30lEQVR42u3dTY6jMBAGUGs4QI7E1XOkPgCSJ00Alw0EpyebHj1vUBL0Ni19Kpd/OuWPjinxeDwej8fj8Xg8Ho/H4/F4PB6Px+Px/hfvK5UxPD7f0+Pn2/cjPz99vzLmx2/zI4yxeH/SZwePx/u9XpUvW07M+bKNx1u3ki+7V77kC4/H68iXpRyZa5SljCn58qxm5k85vCJfeDzeu/myzYEewRIeuwiSLzwe7718Wdozc3NlmiuW0obJ6hcej/ev/ZelYhlioixpo//C4/HeyZcyhmqp6PCR4mxJvvB4vFf50o77yynUyXq3vwePxzvLl2fHJW0rRls1k8L+lxhBg3zh8Xhd86O1h7vFTHhl2XS3frm8Il94PF5Pvoy5rlFiGRMXlW7hob/L4/H68iWluBS9fgrr02WZulpbki88Hu+y/5KbjXW3ZsfLshsmZo/1Ix6P15Mv7Xa5UqMs549SqrMnFjzyhcfjXc+Pmvplim2YsnD0tS9/5AuPxzvLl5IhdTdmK1zG5lC1/guPx+uaH93D9/vFobrjUm+KkS88Hu91/bIES2m1DOVE471tw8gXHo/3Rv2Sq8NF7TLSwaHqu/PTPB6vu36pLsZcY2YoHd0x14cG9F94PF5n/RKrkoP1o21tacz1pbzyhcfjva5ftuKkzIFiK3eKs6X1wNJk/wuPx+vLl7Awfa86uu2i9e43+cLj8a7ql1uZJsUbMbf5UTzYmPR3eTxeX76UMRxd7pKPLq5z/ojH413ny3mUDPFumDVY6omRfOHxeN31S/3/j+KXz3wpO2X0d3k8Xlf/pbqqrt6qm9pDAwe38coXHo93li91cbLb2xsvljqcJskXHo/Xky+puZFhd0zA/Zg8Hu9H+ZKrHbv1anWYH1k/4vF4P+i/tDdixiMEOVzaIF94PN51vpQxnHVc0v5+BuvTPB7vKl8+MSYej8fj8Xg8Ho/H4/F4PB6Px+PxeDze7/b+Ant5KxGYefIdAAAAAElFTkSuQmCC"></div>
+    <div class="where">建议张贴 · <b>奖品兑换台</b></div>
+    <div class="foot">项目一 · AI 节气盲盒与灵犀寻踪　·　未来技术 2604 团支部</div>
+  </div>
+  <div class="card warn" style="--c:#B4442F">
+    <div class="kick">工 作 人 员 · 彩 排</div>
+    <div class="name">一键演示</div>
+    <div class="desc">自动点亮五只精灵并打开演示按钮，<br>开场给老师看流程用。</div>
+    <div class="qrbox"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAnYAAAJ2AQMAAADoml26AAAABlBMVEULESL79uojs0HnAAAC3UlEQVR42u3dTY7iMBAGUGs4QB+Jq+dIHCCSB+jELjshOKg33XreRPTA24z0qVz+Sco/OubE4/F4PB6Px+PxeDwej8fj8Xg8Ho/H+yveLdVxuX+6fv95enz+ql95Pq45fHn95sP7l3528Hi83+s1+VJy4pkvS8zcvzLf82VK8d+uj8f2d/KFx+O9zJelHFnCo35a0iZUMzGC5AuPxzuXL9MaHuscaClj5i505AuPxzufL89EyWHSFP4oX3g83qf9lzKmdWK0RpD+C4/HO58vdVy6KNl5hCFfeDzecb70I1YsuZsmvVzv9v/B4/F286WuQZeq5FYbu7XVcgu/m9UvPB7vzPyoNl7CjOgZJSmtj/KDL/ULj8cbqF+6Femyf7ddtG6zx/yIx+MNz4/qwnTY6rJMk8rC9FLGxCSSLzwe7/38KE6MUlex7DZ95QuPx3s7P1rKkb5+KatJKeyvy3U3r3zh8XjH+ZLzZtYTe7jlmOOtOS2gv8vj8T7ov+Tm/PRSuKTv1epmJiVfeDze4Pxod42oFjWh0nE+gMfjDeRL3OOyvUqqPT+dtk1f+cLj8Y7rlxcnjmL9UnbzxoawfOHxeO/qlxzPAHTX2DV329n/wuPxzuRLHc2K9PrNeXMNb7J+xOPxRvOl9l/iVZipLkynsuMl7I2RLzweb2B+VNagQxkTH+V+b/ULj8c7nS+xnZL31oj6nXjyhcfjDc2P2qt2w6aY1F+8m1I8SSBfeDzeQb60I972HfJlKsGSNzc5yBcej3dQv9TGS39Uul1N2rnmW77weLzj/ktzx27X0Z1j4VLrF/MjHo83ki+1OOlfdXTN+zdp6r/weLxP8iWl+uLpKbVFTfs2JPnC4/HO5EuNknAxQ3uxVOnGyBcejzfef4nvULvEd5fETTEp6e/yeLyhfKnjEjOkva2hPR+g/8Lj8Qby5SfGzOPxeDwej8fj8Xg8Ho/H4/F4PB6Px/vd3n/eihZNsP7U1QAAAABJRU5ErkJggg=="></div>
+    <div class="where">仅内部备份 · <b>请勿张贴</b></div>
+    <div class="foot">项目一 · AI 节气盲盒与灵犀寻踪　·　未来技术 2604 团支部</div>
+  </div>
+</div></body></html>

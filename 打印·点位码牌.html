@@ -1,0 +1,113 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>节气灵犀 · 点位码牌（A4 打印）</title>
+<style>
+@page { size: A4 portrait; margin: 8mm; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; font-family: "Songti SC","STSong","SimSun",serif; color: #0B1122; }
+.sheet { width: 194mm; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr;
+          grid-auto-rows: 138mm; gap: 5mm 6mm; }
+.card { position: relative; border: 0.4mm solid #B08A46; padding: 4mm 5mm 3mm;
+         display: flex; flex-direction: column; align-items: center; overflow: hidden;
+         background: #FBF6EA; break-inside: avoid; }
+.card::before { content:""; position:absolute; left:0; top:0; width:100%; height:3.2mm; background: var(--c); }
+.card::after { content:""; position:absolute; inset:1.4mm; border:.25mm solid rgba(176,138,70,.35); pointer-events:none; }
+.step { font-size: 7.6pt; letter-spacing: .34em; color: #B08A46; margin-top: 3mm; }
+.term { font-size: 26pt; letter-spacing: .16em; margin-top: 1mm; line-height: 1.05; }
+.beast { font-size: 11.5pt; letter-spacing: .5em; color: #4A4438; margin-top: 1.2mm; text-indent:.5em; }
+.zone { font-size: 8pt; color: #6B6355; margin-top: 1.4mm; letter-spacing: .05em; }
+.qrbox { margin: 3.4mm 0 2.4mm; padding: 2mm; background: #FBF6EA; }
+.qrbox img { display: block; width: 56mm; height: 56mm; }
+.code { font-size: 9.4pt; letter-spacing: .16em; color: #4A4438; }
+.code b { font-size: 18pt; letter-spacing: .2em; color: #0B1122; margin-left: 1mm; font-family: "Consolas",monospace; }
+.tip { font-size: 7.8pt; color: #B08A46; letter-spacing: .08em; margin-top: 2.2mm; }
+.foot { position:absolute; bottom: 3mm; width: 88%; text-align:center; font-size: 6.2pt;
+         color: #8A8375; letter-spacing: .04em; white-space: nowrap; overflow: hidden; }
+
+.card.bonus { border-style: dashed; }
+.card.bonus .step { color: #A8823F; }
+.card.bonus .tip { color: #A8823F; }
+
+@media screen { body { background:#e8e4da; padding: 8mm 0; } .sheet { box-shadow: 0 2mm 8mm rgba(0,0,0,.15); }
+  .sheet { background:#fff; padding: 0; } }
+</style></head><body><div class="sheet">
+  <div class="card" style="--c:#6FD8BF">
+    <div class="step">第 1 只 · 灵犀寻踪</div>
+    <div class="term">立春</div>
+    <div class="beast">青　鸟</div>
+    <div class="zone">入口迎宾区 · 主视觉易拉宝旁</div>
+    <div class="qrbox"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAnYAAAJ2AQMAAADoml26AAAABlBMVEULESL79uojs0HnAAAC3UlEQVR42u3dTY6jMBAGUGs4QI6Uq3OkOQCSh07AdpnQMTPZ9OixieiQt2npU7n8Q8ofvZbE4/F4PB6Px+PxeDwej8fj8Xg8Ho/H+1+836le0+Nu/fq2frHe5TyXu6/rnpuH17vi/UqfvXg83s/1Qr6UnNgTZbtLa7DUu+nx5OOR/nfyhcfjnebLXpyUfNmKmq986cqYZ4mzpY184fF4V/KlHUXdnh/pOWjaHpEvPB7vr/KlKVz279QvPB7vI/2XLTy2RNmeLH/M+i88Hu9SvtSr9HDPP5pLvvB4vO/z5Xjt09RNjTKnrjfTzXf7f/B4vJf5Mjd/LzPSczq0Wh4fy164GB/xeLyR8VH3sYRHluc0dYgg4yMejzeUL7WrEuePyox07oqa40y2/wePxzvPl9vpHPRSZ6tTahvC6hcejzcwPup3HKWaIW32zGEIJV94PN73+VK2GpUVu3txElu55btm7CRfeDzeu/HRobnStHlTWM27lzHb3gH5wuPx3tQvMTxqc6Xp/db+y4vVMPKFx+O9zpd5r1FOFv/vo6V2t6P1Lzwe70K+5HAMTO4mleJoyf5GHo83Oj6Khy+UtGmWumxzS9a/8Hi88XxpNi/GExm2mDkMmqx/4fF4F/KlXfHSbwzYv5u6LQTmj3g83mD9kkOPJYWFu81pdnW0pP/C4/GGx0epGRHF8xn6g73VLzwe78r4KO4x6iet2xW7sQUsX3g83vvx0ZziGXVxUW886U79wuPxBvLluIz38GK1k0W9+i88Hu9d/VKvqY6Pcr8xoFkiY/0Lj8cb77/E9wekbhv1rRsmqV94PN54/yWl1G2cvue2mpmT/guPx/vnfIkfKbUvRYo7CdQvPB7vcv0S32jfnz0VNw3IFx6PN9x/KQfX1aFQ84P99/KFx+ON5Eu9pnBow1TfjXTvXnOv/8Lj8Qby5RPXwuPxeDwej8fj8Xg8Ho/H4/F4PB6Px/vZ3h9Iy/uG4jUZtgAAAABJRU5ErkJggg=="></div>
+    <div class="code">灵息码 <b>0104</b></div>
+    <div class="tip">扫码 · 收下这只节气精灵</div>
+    <div class="foot">项目一 · AI 节气盲盒与灵犀寻踪　·　未来技术 2604 团支部</div>
+  </div>
+  <div class="card" style="--c:#8AE06A">
+    <div class="step">第 2 只 · 灵犀寻踪</div>
+    <div class="term">惊蛰</div>
+    <div class="beast">夔</div>
+    <div class="zone">舞台侧翼 · 音箱与麦克风台旁</div>
+    <div class="qrbox"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAnYAAAJ2AQMAAADoml26AAAABlBMVEULESL79uojs0HnAAAC30lEQVR42u3dyW3DMBAFUCIqQCW5dZWUAgwoiU2RQ4q2pcCXBI8Xw0veJcDHcLgorW8d18Tj8Xg8Ho/H4/F4PB6Px+PxeDwej8f7L95nqmPavp7XJX2//IzbTy5rfgk/vn94/4OP9N7B4/H+rtfkS8mJ73zJafOTL7d3OVFqvkyDv5MvPB7vYb7kDLmFx5Jq2oRq5hY6NYIm+cLj8U7my2edJm0f5j+4dj+RLzwe72y+1NlS+GUsauQLj8f7Vf+lzIjqd/ndtU6h9F94PN7BfKlj2nq4j1/CkC88Hu95vrQjVyy54zLXL7pE6da7/T94PN4wX8pWl3Gpsn/XZ4984fF4D/MlpsZSmreljEnh3Vq3yMgXHo/3en6Uyo660uZdSrCscdPd9s76EY/HO5gvYWPdEoqTPDEq60dlYtR1Y+QLj8d7ki9hGandSlenUHEJW3+Xx+OdyJey1aXt4dbQmWuJI194PN6BfAmnFtvzAW2+xKZMki88Hu9ovsQduyk0b/P8qLRhllTTRn+Xx+O9zpe+xxI3xVzWQTVz0X/h8XiH65d167ik3f7dNLqYQf3C4/EO1i91j+48Xk26jblZwrY+zePxXuVL2fGyu1hqHWyzqycJzI94PN6Z+mXqVpNKU2ZpOrrWp3k83pl8WZvN//01mbnEGVwDI194PN6TfIknpudw2rFptWwv4eyj/guPxzuQL/nDsn+3vw1mt0xt/YjH453rv+TRVDODI0oX92PyeLwj+bK/v253sHEfLPovPB7vaP1SCpf2tob4fLVr7L8k90vxeLxj/Zd2DtQ3b+OkqbsURr7weLwX+ZJrlMEzAtplpDpNsn7E4/F+ky/DhyLFimVxfprH453Pl7V5sP18Px8wd5fy1jJGvvB4vHP9l27xuUbJkmJDWL7weLxX+VLH1D0mNi4clcbL7P5dHo93LF/eMa48Ho/H4/F4PB6Px+PxeDwej8fj8Xi8v+19AepkAtnhtypDAAAAAElFTkSuQmCC"></div>
+    <div class="code">灵息码 <b>0305</b></div>
+    <div class="tip">扫码 · 收下这只节气精灵</div>
+    <div class="foot">项目一 · AI 节气盲盒与灵犀寻踪　·　未来技术 2604 团支部</div>
+  </div>
+  <div class="card" style="--c:#E85E4C">
+    <div class="step">第 3 只 · 灵犀寻踪</div>
+    <div class="term">夏至</div>
+    <div class="beast">朱　雀</div>
+    <div class="zone">打卡合影区 · 节气造型背景布前</div>
+    <div class="qrbox"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAnYAAAJ2AQMAAADoml26AAAABlBMVEULESL79uojs0HnAAAC3UlEQVR42u3dTY7iMBAG0NLkAByJq+dIfQCkDND+KZsBkhabHj1vohDzNkif7LIdYvtouwSPx+PxeDwej8fj8Xg8Ho/H4/F4PB7vf/G+orflene+PT5dH1zvtm2Nendr5y11vvWs3p/4bOPxeL/XG/Kl5URNlHIX12Apd/fLree9y/w9+cLj8Z7mSx2cLDVm2jBmjRI697Qpz/pIR77weLzj+dLnQJfvL1xqF/nC4/F+lC9f38/a5TyXYeQLj8f7Yf2lhUcZsbS0KYmi/sLj8Y7kS28tQ55fUpMvPB7vdb48tnFGVNaPphnRtN7t9+DxeP/MlzV9nlakx0FNqe/Wi/kRj8fbNz8aK7q98FI2450eIsj8iMfjHRy/jBtfvjMkb7pbH8u88oXH470cv9ThyKXOj8bRzPxhGL/weLx945e+DWbcqpsu67Ra3csw8oXH473Ll7xi1C65lNsmTS1t5AuPx3s3PzqnMsx4cLq0Uz/fWGdLae1avvB4vPfzo5wo49mBvJt3q4ce5QuPx3uXL23WU4OlbXV5ctdrv/KFx+O9nB/lEUvav9tLLSlYahI538jj8fblSz4cfd4ihrulh878oXzh8Xjv6i99OFKOSm99GenhxLT9Lzwe70D9pZdy5xfvru0bS+8Z1o94PN6++VE+A/D6GNI8TZIvPB5vR76kMm/EtMdlfrGU8QuPx9udL33XXNTwWCMiv9/7of4iX3g83q58GQ9Hpy5rTLXf6BEkX3g83ut8eXLMcZtOHN3beXohuHzh8Xivxy+9LdNppNIznZi2/4XH4/1gfjT/sVpNlHnHrvELj8c7kC8lLvL+3TXyxt011F94PN6n8mVL/w87bupNPeULj8c7ki/tWR2/RH7pVMR0aEC+8Hi8I/WXpy9+2dr/q8kXHo+3J196W4aXwix9GWn+m3v1Fx6PtyNfPtEuPB6Px+PxeDwej8fj8Xg8Ho/H4/F4vN/t/QX0vwVbaKg0oQAAAABJRU5ErkJggg=="></div>
+    <div class="code">灵息码 <b>0621</b></div>
+    <div class="tip">扫码 · 收下这只节气精灵</div>
+    <div class="foot">项目一 · AI 节气盲盒与灵犀寻踪　·　未来技术 2604 团支部</div>
+  </div>
+  <div class="card" style="--c:#E6DCC0">
+    <div class="step">第 4 只 · 灵犀寻踪</div>
+    <div class="term">秋分</div>
+    <div class="beast">玉　兔</div>
+    <div class="zone">奖品兑换台 · 抽奖箱与奖品桌旁</div>
+    <div class="qrbox"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAnYAAAJ2AQMAAADoml26AAAABlBMVEULESL79uojs0HnAAAC30lEQVR42u3dW27qMBAG4FGzAJbE1rOkLAAph0KwxyaAS3np0eeXiEu/l0q/xuMLsX50nILH4/F4PB6Px+PxeDwej8fj8Xg8Ho/3v3hL1DGdX89x/vhwfuRX63r5/LimL59fFe8rPjt4PN7f9Zp8KTlxTpSlZkh+8zIO11f3fydfeDzew3y5FSdTTY05ttqmq1+2tJnkC4/H+2G+lGA5fs+i4va4xIx84fF4v8uXS3tm678s129uUbLIFx6P94v+S//mHFv21HzRf+HxeMP5UsdUa5RHjzTkC4/He54v/ZhvC9PtVKhLlG692/+Dx+Pt5stlDlR2vKypYtn2v2y1TRpxXa2WLzwe71W+3Jai08JR/crW7S3j0DRl5AuPx3s9P5qjbd5260dpmTovKskXHo/3NF/ajXXdwYCpWVu6VjPyhcfjjc6PSpTs7Ni9zohy4VJ228kXHo/3LF+W2lXJG+tKsORNvfVQkv4uj8cbrl+ii5k8FSrzoxIz7WqSfOHxeC/7Lw+WouM2adrSZpYvPB5vdH60EyVrmR+l/sux2RsjX3g83lD9UhaHalNmqlOhLWZyC1h/l8fjDdUvzeUL3WrS3tlH9QuPx/tJvkR03d4p31+Xt/EeU6UjX3g83ki+1ION9+cbu9MC6hcejzeSL/3FUrk4qVHS7+a1f5fH473Kl/Zi77RiFM3+um1i1D7kC4/He54vc3dqMWdI7J0dmMP9Lzweb3B+1F6FmYNlTv2XdNOd/i6PxxucH734tbX2t0sW+cLj8Ubrlz5Ruj26p6bxUk4SyBcejzc8P1qb8CizpZ1pkv4uj8cbzpdanOSj0qmxW88+Rlg/4vF4b+VLuRGzLhWVo0bptIDzRzwe7718aQqXiHobTLlYyv5dHo/3Rv+lXxyKqIeqj/cP+cLj8Z7kSx39+lGaLUVzI6b6hcfjDeTLJ8aJx+PxeDwej8fj8Xg8Ho/H4/F4PB6P97e9f2TcEQdpWMhgAAAAAElFTkSuQmCC"></div>
+    <div class="code">灵息码 <b>0923</b></div>
+    <div class="tip">扫码 · 收下这只节气精灵</div>
+    <div class="foot">项目一 · AI 节气盲盒与灵犀寻踪　·　未来技术 2604 团支部</div>
+  </div>
+  <div class="card" style="--c:#9FC4E8">
+    <div class="step">第 5 只 · 灵犀寻踪</div>
+    <div class="term">冬至</div>
+    <div class="beast">冰　夷</div>
+    <div class="zone">展板区 · 「芯观时序」展板侧</div>
+    <div class="qrbox"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAnYAAAJ2AQMAAADoml26AAAABlBMVEULESL79uojs0HnAAAC2ElEQVR42u3dTY7iMBAG0NLkADkSV8+ROECkDAMJLjtpcASbHj1vImh4m5Y+lcs/xPLVMQePx+PxeDwej8fj8Xg8Ho/H4/F4PB7vf/GuUcZwez3F7c/j41P/xv0jl2V9pA8/3nx4f+K7g8fj/V6vypdnTpR8qYMljftH2u/JFx6P92O+rOXIFh5r/bLktFn/dntcH6/kC4/HO5cvz6lQpGnSeIuZ2xjlC4/H+7B+uUfJmihrN2ZSv/B4vE/7L2vapP5uKVz0X3g83tl8KWPNl1ePNOQLj8d7nS/1uFcl82O2tBYukV/9sN7t/8Hj8Q7zJTdX0jRp680Mu7nTFPKFx+N15ktZMUqznqjavNsjbZExP+LxeB31yz5DluM2b/mCfOHxeJ3zo2vsmr7VaYFmb6/6hcfj9eRL2dWyViVzNRU6atHov/B4vI58yTt2n8cfo/R38zGBy1bGmB/xeLzOfNlSYyjdmCVtdanbvG32yBcej/dufnRJNzLURwGWdFvDbH2ax+OdrF9SlESUg41L2maXjjnmI9byhcfjvahfmo279R6X+hj1UDbMmB/xeLx3+TJFfbBxW62em++kZerShpEvPB7v5fyovhGznGhcDlotWxtGvvB4vJ76Je+hK42XYXfE+uJ+Bh6Pd7L/sr2ZrsKcYnebXX2MWr7weLz386O2uVJPheq1a/ULj8c7Xb+MR92YvKNuLo+wfsTj8brrl6PL6aK66qU5oiRfeDxeX/1yeHA6n5+e2mCxfsTj8br7L1GCpWylS72ZZqdvyBcej9eRL5fmxxkjdvkyNT8Tq37h8Xid+bJ1XIaDPXTx/Bmk0H/h8Xgf5suWIe1R6WsVLPKFx+Ody5e8VTf9fmN7P6b+C4/HO91/Wa+xy7c1DLuV7HD/C4/H68uXMoamzbu2YcbqCqrR/Qw8Hq8vX74xZh6Px+PxeDwej8fj8Xg8Ho/H4/F4PN7v9v4CF+IT1GnF8skAAAAASUVORK5CYII="></div>
+    <div class="code">灵息码 <b>1222</b></div>
+    <div class="tip">扫码 · 收下这只节气精灵</div>
+    <div class="foot">项目一 · AI 节气盲盒与灵犀寻踪　·　未来技术 2604 团支部</div>
+  </div>
+  <div class="card bonus" style="--c:#7FC98F">
+    <div class="step">隐藏彩蛋 · 第 1 枚</div>
+    <div class="term">谷雨</div>
+    <div class="beast">乘　黄</div>
+    <div class="zone">社团展示台 · 长桌最外侧</div>
+    <div class="qrbox"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAnYAAAJ2AQMAAADoml26AAAABlBMVEULESL79uojs0HnAAAC1ElEQVR42u3dUW6rMBAFUOtlAVlSts6SugAkXhvAMzaEkCg/rY5/UGh6fiJdjcfGlOmjYyw8Ho/H4/F4PB6Px+PxeDwej8fj8Xi8v+J9lRiX+HSb7p9u81fqJX15vjl7/8pnB4/H+71eky81J9Z8WYJljG8O683vy/b/5AuPx3uYL1Gx/ETJUtSstc1lrXmu2wiSLzwe74V8mfo50Bws92rmJl94PN4n6pfvsVQs9aZ84fF47/df7q2WJW1+8qUNFv0XHo/3Wr7EuHRRsnNp507yhcfjHeTLdmwWptube+vdfg8ej7ebL8P6Kf72tTZ2h5LTJv5vVL/weLxT+dIFS9dcKaXZDZN6v/KFx+Md919ic27Tammbvo+22ckXHo932H9ZM6TZ4xIbX9LGuqWMuQ/zIx6PdyJflq0uc2qUsjZeasVSHhQu8oXH4x3Oj0qJHkuqWNbLtMmXWunIFx6P96z/Eg8GXGM1Kfq7+ebyadTf5fF4J+ZHdSq0WSMq0YbJe3uL5wN4PN7Z+mWnDVO602DyanVeyZYvPB7vsH5ZL2NULPdSpU6F6t9y01e+8Hi8k/XLUHIbZpri4JfU+20fgZQvPB7vOF92V6ujcJm6QxvKzqTJ78Hj8R7VL8vGujk1Nvvr0sQoFrStH/F4vFP1S2q87CxT1yeO8hZf++t4PN7J+uUa/Ze2KdNukVG/8Hi8t+ZHT3bbpZcK6L/weLyT86M8bt0e3VKaFwfUr8gXHo/3LF/aUV9MUo/CjJgp3WvW5AuPxztfvzRH1XUH16WzG/R3eTze+f5L//6Aun+3L1yiftHf5fF4Z/JlyZD2VUe52zvsP/QoX3g83ov5srdavfnk+SMej/d6vjw+uG5wPiaPx3u7/9IuHKWHBuJppPzSe/nC4/EO8yVGX7/kozDHHDr6Lzwe70S+fGKMPB6Px+PxeDwej8fj8Xg8Ho/H4/F4vN/t/QdU1RD4+8/YUQAAAABJRU5ErkJggg=="></div>
+    <div class="code">灵息码 <b>0420</b></div>
+    <div class="tip">扫码 · 这只不在名册上</div>
+    <div class="foot">项目一 · AI 节气盲盒与灵犀寻踪　·　未来技术 2604 团支部</div>
+  </div>
+  <div class="card bonus" style="--c:#CBB98E">
+    <div class="step">隐藏彩蛋 · 第 2 枚</div>
+    <div class="term">霜降</div>
+    <div class="beast">麒　麟</div>
+    <div class="zone">观众席侧廊 · 立柱黑影里</div>
+    <div class="qrbox"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAnYAAAJ2AQMAAADoml26AAAABlBMVEULESL79uojs0HnAAAC3ElEQVR42u3dQW7CMBAFUKscIEfq1XOkHACJAnXssQOJQWxaPW8QFN6m0tfM2EnS5aPrnHg8Ho/H4/F4PB6Px+PxeDwej8fj8Xj/xVtSXafru+/L9eW2ru+n3y+n64f5JXz59uHqfaXPLh6P93e9Jl9KTuRgiWtONZOm5iuLfOHxeAP5ksuRe/1yL2NysCzNN3MELbXSkS88Hu+1fMmlyv2l1C9r0yRfeDzem/lyK1zq/CUPXqamP5IvPB7vrflL6YhKfxSbJvMXHo/3Wr7UVfaPnr+EJV94PN5+vrSrzF9q/VJ+ECuWbr/b/4PH4z3Ml3lNlDiGqROXUNvc1/Q7otEf8Xi8ofrlvLY7Yf6SUjzx0h26M3/h8XjD85cSJXPJl7JbHX8QjvHKFx6Pd9wfrXGRoyQkSn/MLm4xmb/weLzj/mgdvJRRS9yKbkInz1/WQzHyhcfj7fZHsd1Zwom6R2djYhLpj3g83nF/FI/SfV/a+W4tcWLoqF94PN5Yf7Q53FIypOxd94kiX3g83lB/FIcr/aWM8TLHOXWXQMoXHo93lC9lj2ipY5iU6jHe9jJH810ejzc8f4lXTMfiJKZNc77O+V0ejzeaL/2tMKf1w7ncbepc38UDv/KFx+Pt5suDGmVOm44o1jb6Ix6PN5Ivsd3Z26aO985Uv/B4vON8CdtB6x+305jSJtWfm7/weLyh+cvp0Y1fTs+O4Nmf5vF4g/VL2YruboXZzHfj9QGub+TxeMPzl2enYeK0t/2b+QuPxxubv9TBy/K0xAm34W17J/nC4/F2+qNuG6l/Ikm8RUx/0le+8Hi8o/lLvPFueKJaOfiyqW3kC4/Hey1f4j1ewtPW2qcJuD8Dj8d7q34prVBK3WNKps00Rr7weLxX5i8pxQyp61R3sj3/iMfjDeZLzJBwx932xG570YD+iMfjDeTLJ9aZx+PxeDwej8fj8Xg8Ho/H4/F4PB6P97e9Hz9hMMAl/UBfAAAAAElFTkSuQmCC"></div>
+    <div class="code">灵息码 <b>1023</b></div>
+    <div class="tip">扫码 · 这只不在名册上</div>
+    <div class="foot">项目一 · AI 节气盲盒与灵犀寻踪　·　未来技术 2604 团支部</div>
+  </div>
+  <div class="card bonus" style="--c:#7FA0D8">
+    <div class="step">隐藏彩蛋 · 第 3 枚</div>
+    <div class="term">大雪</div>
+    <div class="beast">烛　龙</div>
+    <div class="zone">入口内侧立柱 · 贴得比较低</div>
+    <div class="qrbox"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAnYAAAJ2AQMAAADoml26AAAABlBMVEULESL79uojs0HnAAAC5UlEQVR42u3dQW7iQBAF0NJwAI7kq/tIHADJQxzbVW0TaBI2iV5vMhDyNiN9VZW7m5jeuq7B4/F4PB6Px+PxeDwej8fj8Xg8Ho/H+yveJXKdbq+G6faP8zTG/Lvh48Mfr+Y1/25bQ3r/4r2Lx+P9Xq/Jly0nbvmyxE+swbK8uaXN+pHm7+QLj8f7Ml/W4uQzPHbFyfSZL1vaXLLSkS88Hu+VfKmlSu2WrutH5AuPx/tWvlzu9U7Lmxf5wuPxfjB/KRPduWKJWOe7p2ZEY/7C4/F68iXXqWmM7v4oS77weLzH+fLlmgcvy9OkiCxc7j3v9v/B4/Hu5stY3j+vz4+yMdpKlaV3qq/kC4/He9If1VFL3f9S3qwRNOqPeDxeX74MUxYu248x1o0vZe/dWEY0+iMej9eZL1GOApwyWMa1aaqPqUP9wuPx+uYvW0e07n+51h1163x3+7utoZIvPB7vWb6MUQ8eRbNVdyiHkmrvJF94PF53/XKc4Wa3VDf1XvN35i88Hu/Z/CUizzDO61RPBNQxbw5lzHd5PF5nfxT1cPShP2q2uuQYRn/E4/G6+6NdxbLETNTTSMsr5xt5PF5Xf1QvfjnnMcfc8dL2R/a/8Hi8V/qjcvFL7K56yY+U2xrmpX7h8Xhd+dJu491aoXxiNO0iyPMjHo/3vD+qz4/KE+ldtxR5G+80mb/weLzO+Ut7uW4tTtqLd4dJ/cLj8V7Ml2M1czhG3dyWab7L4/E682V9VBT1fGO2SXeOIalfeDze83xpVz1N3fZOzZv5Sr7weLwH9Uuu8uUAsVYzd75iwP4XHo/36vwl8+V4dqDOX9QvPB6vf/5SipNovopk2/FSpzHmLzwe71v5sr/Nrr0msz37KF94PN7L+bJ/jDQ090tN5i88Hu9H85caJWPz3QJh/wuPx+vLl1zHE9P1S2OXwUtkNSNfeDzeo3x5x7ryeDwej8fj8Xg8Ho/H4/F4PB6Px+Pxfrf3HysGEthdsgxnAAAAAElFTkSuQmCC"></div>
+    <div class="code">灵息码 <b>1207</b></div>
+    <div class="tip">扫码 · 这只不在名册上</div>
+    <div class="foot">项目一 · AI 节气盲盒与灵犀寻踪　·　未来技术 2604 团支部</div>
+  </div>
+</div></body></html>
