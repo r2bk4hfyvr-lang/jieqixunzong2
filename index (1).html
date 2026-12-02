@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F7F2E7">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>节气灵犀 · AI 守护神</title>
+<meta name="description" content="特色团日路演 · 项目一：AI 节气盲盒与灵犀寻踪">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+<div class="stars"></div>
+<canvas class="fx" id="fx"></canvas>
+<canvas class="fx fx2" id="fx2"></canvas>
+<div class="grain"></div>
+
+<div class="app">
+
+  <!-- ============ 01 封面 ============ -->
+  <section class="screen on" id="s-cover">
+    <canvas class="cover-fx" id="coverFx"></canvas>
+    <div class="cover-scrim"></div>
+    <div class="kicker">特色团日 · 路演项目一</div>
+    <h1 class="cover-title">节气灵犀</h1>
+    <div class="cover-sub">AI 节气盲盒 · 灵犀寻踪</div>
+    <p class="cover-desc">
+      在路演现场找回五只走失的节气精灵，<br>
+      把你的生日交给 AI——<br>
+      它会为你唤醒一位<br>
+      专属的「节气守护神」。
+    </p>
+    <div class="cover-actions">
+      <div class="btn shine" id="btnStart">开 始 寻 踪</div>
+    </div>
+    <div class="cover-org">
+      舞蹈表演 2601 · 未来技术 2604 · 集成电路 2601<br>联合团支部
+    </div>
+    <div class="cover-flow">扫码 · 集灵 · 唤神 · 抽奖</div>
+    <div class="cover-tools">
+      <span class="tool" id="btnRule">玩法说明</span>
+      <span class="tool" id="btnSound">音效：开</span>
+    </div>
+  </section>
+
+  <!-- ============ 02 寻踪 ============ -->
+  <section class="screen" id="s-hunt">
+    <div class="hunt-head">
+      <div>
+        <div class="kicker">STEP 01</div>
+        <h2 class="h2" style="margin-top:8px">灵犀寻踪</h2>
+      </div>
+      <div class="counter">已寻回 <b id="foundNum">0</b>/5</div>
+    </div>
+    <p class="p" style="margin-top:4px">
+      五种「灵息」散落在路演区域。走到点位，扫描那里的二维码，精灵便会现身。
+    </p>
+
+    <div class="radar-wrap">
+      <div class="radar">
+        <div class="radar-core"><div class="t">灵 息<br>感 应</div></div>
+      </div>
+    </div>
+
+    <div class="slots" id="slots"></div>
+
+    <div class="link" id="btnManual">扫不出来？手动输入灵息码</div>
+    <div class="link" id="btnDemo" style="display:none;opacity:.45;margin-top:10px">（演示用）一键点亮全部精灵</div>
+  </section>
+
+  <!-- ============ 03 AI 终端 ============ -->
+  <section class="screen" id="s-ai">
+    <div class="kicker">STEP 02</div>
+    <h2 class="h2" style="margin-top:8px">AI 节气终端</h2>
+    <p class="p" style="margin-top:4px">
+      五灵归位。现在告诉我——你出生的那天，以及你是怎样的人。
+    </p>
+
+    <div class="field">
+      <div class="label">出生日期 <span>公历</span></div>
+      <input type="date" id="birth" min="1950-01-01" max="2030-12-31">
+    </div>
+
+    <div class="field">
+      <div class="label">性格关键词 <span id="traitTip">选 2–3 个</span></div>
+      <div class="chips" id="chips"></div>
+    </div>
+
+    <div class="field">
+      <div class="label">此刻最想求的一件事 <span>可留空</span></div>
+      <input type="text" id="wish" maxlength="18" placeholder="例如：想顺利通过这次考核">
+    </div>
+
+    <div class="btn mt16 shine" id="btnGen">唤 醒 守 护 神</div>
+    <div class="small center mt16">生成结果含 AI 画像与性格解析，可保存为图片带走</div>
+  </section>
+
+  <!-- ============ 04 结果 ============ -->
+  <section class="screen" id="s-card">
+    <div class="kicker">STEP 03</div>
+    <h2 class="h2" style="margin-top:8px">你的节气守护神</h2>
+
+    <div class="card-stage"><div class="card-glow"></div><canvas id="cardCanvas"></canvas></div>
+
+    <div class="reading" id="reading"></div>
+
+    <div class="btn mt16 shine" id="btnSave">保 存 图 片</div>
+    <div class="btn ghost mt8" id="btnToLucky">领取抽奖机会</div>
+    <div class="small center mt16" id="btnShare">复制一段文字，发给朋友</div>
+  </section>
+
+  <!-- ============ 05 抽奖 ============ -->
+  <section class="screen" id="s-lucky">
+    <div class="kicker">STEP 04</div>
+    <h2 class="h2" style="margin-top:8px">节气抽奖</h2>
+    <p class="p" style="margin-top:4px">集齐五灵并唤醒守护神，获得一次抽奖机会。</p>
+
+    <div class="wheel-wrap">
+      <div class="pointer"></div>
+      <canvas id="wheel"></canvas>
+      <div class="wheel-hub" id="hub">开 始</div>
+    </div>
+    <div class="prize-txt" id="prizeTxt"></div>
+
+    <div class="hr"></div>
+    <div class="small center">
+      凭本页中奖结果，到「奖品兑换台」<br>出示手机现场兑换
+    </div>
+  </section>
+
+</div>
+
+<!-- 底部导航 -->
+<nav class="tabbar" id="tabbar">
+  <div class="tab on" data-go="hunt"><div class="ic">寻</div><div class="tx">灵犀寻踪</div></div>
+  <div class="tab lock" data-go="ai"><div class="ic">神</div><div class="tx">守护神</div></div>
+  <div class="tab lock" data-go="lucky"><div class="ic">签</div><div class="tx">抽奖</div></div>
+</nav>
+
+<!-- 节气入场大字 -->
+<div class="tintro" id="termIntro" aria-hidden="true">
+  <div class="ti-art" id="tiArt"></div>
+  <div class="ti-name" id="tiName">立春</div>
+  <div class="ti-meta"><span id="tiBeast">青鸟</span><i>·</i><span id="tiZone">第 1 / 5 只</span></div>
+  <div class="ti-seal">时</div>
+  <div class="ti-hint">灵 息 已 至</div>
+</div>
+
+<!-- 捕获动画 -->
+<div class="cap" id="cap">
+  <img class="cap-art" id="capArt" alt="">
+  <div class="cap-scrim"></div>
+  <canvas class="cap-fx" id="capFx"></canvas>
+  <video class="cap-video" id="capVideo" muted playsinline loop preload="none"></video>
+  <div class="inner">
+    <div class="t1">灵 息 捕 获</div>
+    <div class="halo">
+      <div class="ripple"></div><div class="ripple r2"></div><div class="ripple r3"></div>
+      <div class="medal" id="capMedal">立春</div>
+    </div>
+    <div class="t2" id="capName">青鸟</div>
+    <div class="t3" id="capZone">入口迎宾区</div>
+    <div class="t4" id="capPoem"></div>
+    <div class="btn shine" id="capOk">收 入 图 鉴</div>
+  </div>
+</div>
+
+<!-- 召唤过场 -->
+<div class="ritual" id="ritual">
+  <canvas class="ritual-fx" id="ritualFx"></canvas>
+  <video class="ritual-video" id="ritualVideo" muted playsinline loop preload="none"></video>
+  <div class="ritual-inner">
+    <div class="rt-step" id="rtStep">正在推演你的时令</div>
+    <div class="rt-ring"><div class="rt-medal" id="rtTerm">立春</div></div>
+    <div class="rt-beast" id="rtBeast">青鸟</div>
+    <div class="rt-tip" id="rtTip"></div>
+  </div>
+  <div class="ritual-skip" id="rtSkip">跳过</div>
+</div>
+
+<!-- 手动输入 -->
+<div class="sheet" id="sheetCode">
+  <div class="panel">
+    <div class="close" data-close="sheetCode">✕</div>
+    <h3 class="h2" style="font-size:18px">输入灵息码</h3>
+    <p class="p" style="font-size:12.5px">每个点位的码牌上都印着四位数字，例如 <em style="color:var(--gold)">0104</em>。</p>
+    <input type="text" id="codeInput" inputmode="numeric" maxlength="4" placeholder="请输入 4 位灵息码"
+           style="letter-spacing:.4em;text-align:center;font-size:20px">
+    <div class="btn mt16" id="btnCodeOk">确 认</div>
+  </div>
+</div>
+
+<!-- 玩法说明 -->
+<div class="sheet" id="sheetRule">
+  <div class="panel">
+    <div class="close" data-close="sheetRule">✕</div>
+    <h3 class="h2" style="font-size:18px">怎么玩</h3>
+    <div class="rules">
+      <div class="rule"><b>01</b><span>扫<em>入口码</em>进场，点「开始寻踪」</span></div>
+      <div class="rule"><b>02</b><span>到五个点位，各扫一次那里的码，五只节气精灵依次归位</span></div>
+      <div class="rule"><b>03</b><span>五灵集齐后，在「AI 节气终端」输入生日与 2–3 个性格词</span></div>
+      <div class="rule"><b>04</b><span>唤醒你的「节气守护神」，可保存图片带走</span></div>
+      <div class="rule"><b>05</b><span>领取抽奖机会，转盘一次，凭结果到兑换台领奖</span></div>
+    </div>
+    <div class="hr"></div>
+    <p class="p" style="font-size:12.5px">
+      进度保存在本机，换手机或清缓存会重来；<br>
+      五个点位顺序随意；扫不出来可点「手动输入灵息码」。
+    </p>
+    <div class="codes">
+      <span>立春 0104</span><span>惊蛰 0305</span><span>夏至 0621</span><span>秋分 0923</span><span>冬至 1222</span>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<div class="imgview" id="imgview">
+  <div style="text-align:center;max-height:100%">
+    <img id="saveImg" alt="节气守护神">
+    <div class="small" style="margin-top:14px;color:#B9B2A2">长按图片保存到相册 · 点击任意处关闭</div>
+  </div>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="assets/lore.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
